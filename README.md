@@ -4,6 +4,23 @@
 
 ---
 
+## Giao diện ứng dụng
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/01_home_light.png" width="240" alt="Trang chủ (Light)"/><br/><sub><b>Trang chủ (Light)</b></sub></td>
+    <td align="center"><img src="docs/screenshots/02_home_dark.png" width="240" alt="Trang chủ (Dark Mode)"/><br/><sub><b>Trang chủ (Dark Mode)</b></sub></td>
+    <td align="center"><img src="docs/screenshots/03_new_word_ipa.png" width="240" alt="Học từ mới & IPA quen mắt"/><br/><sub><b>Học từ mới &amp; IPA quen mắt</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/04_word_detail_speaking.png" width="240" alt="Chi tiết từ & Luyện phát âm"/><br/><sub><b>Chi tiết từ &amp; Luyện phát âm</b></sub></td>
+    <td align="center"><img src="docs/screenshots/05_practice_hub.png" width="240" alt="Trung tâm Luyện tập"/><br/><sub><b>Trung tâm Luyện tập</b></sub></td>
+    <td align="center"><img src="docs/screenshots/06_screen_time_limits.png" width="240" alt="Giới hạn Screen Time"/><br/><sub><b>Giới hạn Screen Time</b></sub></td>
+  </tr>
+</table>
+
+---
+
 ## Tính năng nổi bật
 
 - **Hệ thống học từ vựng thích ứng (SRS & CEFR A1–C2):**
