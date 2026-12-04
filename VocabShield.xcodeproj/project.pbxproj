@@ -1,0 +1,1480 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		20000001 /* VocabShieldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000011 /* VocabShieldApp.swift */; };
+		20000002 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000012 /* Theme.swift */; };
+		20000003 /* AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000013 /* AppTab.swift */; };
+		20000004 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000014 /* MainTabView.swift */; };
+		20000005 /* VocabularyWord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000015 /* VocabularyWord.swift */; };
+		20000006 /* VocabularyTopic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000016 /* VocabularyTopic.swift */; };
+		20000007 /* ReviewRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000017 /* ReviewRecord.swift */; };
+		20000008 /* AppLimitRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000018 /* AppLimitRule.swift */; };
+		20000009 /* NotificationPreference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000019 /* NotificationPreference.swift */; };
+		2000000A /* Persistence/DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000001A /* Persistence/DatabaseService.swift */; };
+		2000000B /* Home/HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000001B /* Home/HomeView.swift */; };
+		2000000E /* Limits/LimitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000001E /* Limits/LimitsView.swift */; };
+		2000000F /* Settings/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000001F /* Settings/SettingsView.swift */; };
+		2000002A /* Audio/AudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000003A /* Audio/AudioService.swift */; };
+		2000002B /* Vocabulary/AddWordSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000003B /* Vocabulary/AddWordSheet.swift */; };
+		2000002C /* Vocabulary/EditWordSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000003C /* Vocabulary/EditWordSheet.swift */; };
+		2000002D /* Vocabulary/WordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000003D /* Vocabulary/WordDetailView.swift */; };
+		20000082 /* SRS/SRSEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000081 /* SRS/SRSEngine.swift */; };
+		20000084 /* Quiz/QuizEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000083 /* Quiz/QuizEngine.swift */; };
+		20000086 /* Practice/QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000085 /* Practice/QuizView.swift */; };
+		20000092 /* Notification/NotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000091 /* Notification/NotificationScheduler.swift */; };
+		20000094 /* Notification/NotificationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000093 /* Notification/NotificationDelegate.swift */; };
+		200000A2 /* ScreenTime/ScreenTimeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000A1 /* ScreenTime/ScreenTimeManager.swift */; };
+		200000A4 /* ScreenTime/ScreenTimeMonitoringCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000A3 /* ScreenTime/ScreenTimeMonitoringCoordinator.swift */; };
+		200000B2 /* ScreenTime/UnlockSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000B1 /* ScreenTime/UnlockSessionManager.swift */; };
+		200000B4 /* ScreenTime/EmergencyExitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000B3 /* ScreenTime/EmergencyExitManager.swift */; };
+		200000D2 /* ScreenTime/ShieldConfigurationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000D1 /* ScreenTime/ShieldConfigurationService.swift */; };
+		200000D4 /* ScreenTime/DeviceActivityMonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000D3 /* ScreenTime/DeviceActivityMonitorService.swift */; };
+		200000D6 /* Widget/WordOfTheDayWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000D5 /* Widget/WordOfTheDayWidgetView.swift */; };
+		200000D8 /* Vocabulary/VocabularyIllustrationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000D7 /* Vocabulary/VocabularyIllustrationService.swift */; };
+		200000DA /* Persistence/ForumFlashImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000D9 /* Persistence/ForumFlashImporter.swift */; };
+		200000E3 /* UnlockSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000E2 /* UnlockSession.swift */; };
+		200000E5 /* Limits/EditAppLimitSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000E4 /* Limits/EditAppLimitSheet.swift */; };
+		200000E8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000E9 /* Assets.xcassets */; };
+		200000EC /* ScreenTime/SharedScreenTimeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000EB /* ScreenTime/SharedScreenTimeStore.swift */; };
+		200000F2 /* Persistence/SampleVocabularySeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000F1 /* Persistence/SampleVocabularySeeder.swift */; };
+		200000F4 /* ScreenTime/DeviceActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000EF /* ScreenTime/DeviceActivityMonitorExtension.swift */; };
+		200000F6 /* ScreenTime/ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000F5 /* ScreenTime/ShieldConfigurationExtension.swift */; };
+		200000F8 /* ScreenTime/ShieldActionExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000F7 /* ScreenTime/ShieldActionExtension.swift */; };
+		20000B01 /* forumflash-cities-urban-life.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A01 /* forumflash-cities-urban-life.csv */; };
+		20000B02 /* forumflash-crime-justice.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A02 /* forumflash-crime-justice.csv */; };
+		20000B03 /* forumflash-culture-heritage.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A03 /* forumflash-culture-heritage.csv */; };
+		20000B04 /* forumflash-economy-consumerism.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A04 /* forumflash-economy-consumerism.csv */; };
+		20000B05 /* forumflash-education-learning.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A05 /* forumflash-education-learning.csv */; };
+		20000B06 /* forumflash-energy-resources.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A06 /* forumflash-energy-resources.csv */; };
+		20000B07 /* forumflash-environment-climate.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A07 /* forumflash-environment-climate.csv */; };
+		20000B08 /* forumflash-equality-social-change.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A08 /* forumflash-equality-social-change.csv */; };
+		20000B09 /* forumflash-family-children.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A09 /* forumflash-family-children.csv */; };
+		20000B10 /* forumflash-food-agriculture.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A10 /* forumflash-food-agriculture.csv */; };
+		20000B11 /* forumflash-globalisation-trade.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A11 /* forumflash-globalisation-trade.csv */; };
+		20000B12 /* forumflash-government-policy.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A12 /* forumflash-government-policy.csv */; };
+		20000B13 /* forumflash-health-well-being.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A13 /* forumflash-health-well-being.csv */; };
+		20000B14 /* forumflash-housing-communities.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A14 /* forumflash-housing-communities.csv */; };
+		20000B15 /* forumflash-language-communication.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A15 /* forumflash-language-communication.csv */; };
+		20000B16 /* forumflash-media-advertising.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A16 /* forumflash-media-advertising.csv */; };
+		20000B17 /* forumflash-oceans-water.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A17 /* forumflash-oceans-water.csv */; };
+		20000B18 /* forumflash-personal-finance-household-life.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A18 /* forumflash-personal-finance-household-life.csv */; };
+		20000B19 /* forumflash-population-migration.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A19 /* forumflash-population-migration.csv */; };
+		20000B20 /* forumflash-science-research.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A20 /* forumflash-science-research.csv */; };
+		20000B21 /* forumflash-sport-active-lifestyles.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A21 /* forumflash-sport-active-lifestyles.csv */; };
+		20000B22 /* forumflash-technology-digital-life.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A22 /* forumflash-technology-digital-life.csv */; };
+		20000B23 /* forumflash-tourism-travel.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A23 /* forumflash-tourism-travel.csv */; };
+		20000B24 /* forumflash-transport-mobility.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A24 /* forumflash-transport-mobility.csv */; };
+		20000B25 /* forumflash-work-employment.csv in Resources */ = {isa = PBXBuildFile; fileRef = 20000A25 /* forumflash-work-employment.csv */; };
+		20000B26 /* Audio/quiz_correct.wav in Resources */ = {isa = PBXBuildFile; fileRef = 20000A26 /* Audio/quiz_correct.wav */; };
+		20000B27 /* Audio/quiz_incorrect.wav in Resources */ = {isa = PBXBuildFile; fileRef = 20000A27 /* Audio/quiz_incorrect.wav */; };
+		20000B28 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 200000E1 /* PrivacyInfo.xcprivacy */; };
+		21000001 /* DatabaseServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21000011 /* DatabaseServiceTests.swift */; };
+		21000002 /* DesignSystemTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21000012 /* DesignSystemTests.swift */; };
+		21000003 /* NavigationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21000013 /* NavigationTests.swift */; };
+		21000004 /* VocabularyCRUDTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21000016 /* VocabularyCRUDTests.swift */; };
+		21000082 /* SRSEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21000081 /* SRSEngineTests.swift */; };
+		21000084 /* QuizEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21000083 /* QuizEngineTests.swift */; };
+		21000092 /* NotificationSchedulerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21000091 /* NotificationSchedulerTests.swift */; };
+		210000A2 /* ScreenTimeManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210000A1 /* ScreenTimeManagerTests.swift */; };
+		210000B2 /* UnlockSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210000B1 /* UnlockSessionTests.swift */; };
+		210000D2 /* WidgetProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210000D1 /* WidgetProviderTests.swift */; };
+		210000D4 /* ShieldConfigurationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210000D3 /* ShieldConfigurationTests.swift */; };
+		210000F2 /* SampleVocabularySeederTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210000F1 /* SampleVocabularySeederTests.swift */; };
+		22000001 /* ScreenTime/DeviceActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000EF /* ScreenTime/DeviceActivityMonitorExtension.swift */; };
+		22000002 /* ScreenTime/SharedScreenTimeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000EB /* ScreenTime/SharedScreenTimeStore.swift */; };
+		22000003 /* DeviceActivityMonitorExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 22000010 /* DeviceActivityMonitorExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		23000001 /* ScreenTime/ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000F5 /* ScreenTime/ShieldConfigurationExtension.swift */; };
+		23000002 /* ScreenTime/SharedScreenTimeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000EB /* ScreenTime/SharedScreenTimeStore.swift */; };
+		23000003 /* ShieldConfigurationExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 23000010 /* ShieldConfigurationExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		24000001 /* ScreenTime/ShieldActionExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000F7 /* ScreenTime/ShieldActionExtension.swift */; };
+		24000002 /* ScreenTime/SharedScreenTimeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000EB /* ScreenTime/SharedScreenTimeStore.swift */; };
+		24000003 /* ShieldActionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 24000010 /* ShieldActionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		25000001 /* Widget/ScrollingoWidgetShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25000011 /* Widget/ScrollingoWidgetShared.swift */; };
+		25000002 /* Persistence/DailyGoalAndCloudSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25000012 /* Persistence/DailyGoalAndCloudSyncService.swift */; };
+		25000003 /* Practice/QuickAudioReviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25000013 /* Practice/QuickAudioReviewSheet.swift */; };
+		25000021 /* Extensions/ScrollingoWidgetExtension/ScrollingoWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25000023 /* Extensions/ScrollingoWidgetExtension/ScrollingoWidgetBundle.swift */; };
+		25000022 /* Widget/ScrollingoWidgetShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25000011 /* Widget/ScrollingoWidgetShared.swift */; };
+		25000025 /* ScrollingoWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 25000024 /* ScrollingoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		26000001 /* AvatarComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26000011 /* AvatarComponents.swift */; };
+		26000002 /* OnboardingAndTour.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26000012 /* OnboardingAndTour.swift */; };
+		26000003 /* Persistence/AccountAuthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26000013 /* Persistence/AccountAuthModels.swift */; };
+		26000004 /* Persistence/AccountSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26000014 /* Persistence/AccountSessionManager.swift */; };
+		26000005 /* Persistence/FirebaseOAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26000015 /* Persistence/FirebaseOAuthService.swift */; };
+		26000006 /* Persistence/AvatarStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26000016 /* Persistence/AvatarStorageService.swift */; };
+		26000007 /* Home/CollectionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26000017 /* Home/CollectionDetailView.swift */; };
+		26000008 /* Home/CollectionSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26000018 /* Home/CollectionSheets.swift */; };
+		26000009 /* Home/FirstTimeOnboardingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26000019 /* Home/FirstTimeOnboardingSheet.swift */; };
+		2600000B /* Settings/AccountAuthSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2600001B /* Settings/AccountAuthSheets.swift */; };
+		2600000C /* Practice/QuizComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2600001C /* Practice/QuizComponents.swift */; };
+		2600000D /* Practice/NewWordFamiliarizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2600001D /* Practice/NewWordFamiliarizationView.swift */; };
+		2600000E /* Practice/ThreeStageLearningSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2600001E /* Practice/ThreeStageLearningSessionView.swift */; };
+		2600000F /* Quiz/CollectionLevelPartitioner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2600001F /* Quiz/CollectionLevelPartitioner.swift */; };
+		27000001 /* Persistence/ScrollingoKeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27000011 /* Persistence/ScrollingoKeychainStore.swift */; };
+		27000002 /* SprintASecurityAndSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27000012 /* SprintASecurityAndSyncTests.swift */; };
+		27000021 /* Extensions/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 27000013 /* Extensions/PrivacyInfo.xcprivacy */; };
+		27000022 /* Extensions/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 27000013 /* Extensions/PrivacyInfo.xcprivacy */; };
+		27000023 /* Extensions/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 27000013 /* Extensions/PrivacyInfo.xcprivacy */; };
+		27000024 /* Extensions/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 27000013 /* Extensions/PrivacyInfo.xcprivacy */; };
+		27000031 /* SprintBLearningAudioScreenTimeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27000032 /* SprintBLearningAudioScreenTimeTests.swift */; };
+		27000041 /* SprintCUXNotificationsPerformanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27000042 /* SprintCUXNotificationsPerformanceTests.swift */; };
+		28000001 /* LearningEngine/AnswerEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000002 /* LearningEngine/AnswerEvaluator.swift */; };
+		28000003 /* LearningEngine/SRSScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000004 /* LearningEngine/SRSScheduler.swift */; };
+		28000005 /* LearningEngine/ContextSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000006 /* LearningEngine/ContextSelector.swift */; };
+		28000007 /* LearningEngine/WordSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000008 /* LearningEngine/WordSelector.swift */; };
+		28000009 /* LearningEngine/SessionPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2800000A /* LearningEngine/SessionPlanner.swift */; };
+		2800000B /* LearningEngine/VocabularyDataAuditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2800000C /* LearningEngine/VocabularyDataAuditor.swift */; };
+		2800000D /* LearningEngineV2Phase1Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2800000E /* LearningEngineV2Phase1Tests.swift */; };
+		28000011 /* LearningEngine/SkillTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000012 /* LearningEngine/SkillTracker.swift */; };
+		28000013 /* LearningEngine/ExerciseSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000014 /* LearningEngine/ExerciseSelector.swift */; };
+		28000015 /* LearningEngine/ReviewBacklogManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000016 /* LearningEngine/ReviewBacklogManager.swift */; };
+		28000017 /* LearningEngine/LearningAnalytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000018 /* LearningEngine/LearningAnalytics.swift */; };
+		28000019 /* LearningEngineV2Phase2Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2800001A /* LearningEngineV2Phase2Tests.swift */; };
+		28000021 /* LearningEngine/ExtendedExampleBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000022 /* LearningEngine/ExtendedExampleBank.swift */; };
+		28000023 /* LearningEngine/CollocationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000024 /* LearningEngine/CollocationEngine.swift */; };
+		28000025 /* LearningEngine/MultiSenseCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000026 /* LearningEngine/MultiSenseCoordinator.swift */; };
+		28000027 /* LearningEngine/FSRSScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000028 /* LearningEngine/FSRSScheduler.swift */; };
+		28000029 /* LearningEngineV2Phase3Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2800002A /* LearningEngineV2Phase3Tests.swift */; };
+		28000031 /* LearningEngine/LexicalMetadataResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000032 /* LearningEngine/LexicalMetadataResolver.swift */; };
+		28000033 /* NewWordLexicalIPAAudioTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000034 /* NewWordLexicalIPAAudioTests.swift */; };
+		28000041 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000042 /* AppTypography.swift */; };
+		28000043 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000042 /* AppTypography.swift */; };
+		28000044 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28000045 /* Montserrat-SemiBold.ttf */; };
+		28000046 /* NotoSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28000047 /* NotoSans-Regular.ttf */; };
+		28000048 /* NotoSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28000049 /* NotoSans-Medium.ttf */; };
+		2800004A /* NotoSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2800004B /* NotoSans-SemiBold.ttf */; };
+		2800004C /* Montserrat-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2800004D /* Montserrat-OFL.txt */; };
+		2800004E /* NotoSans-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2800004F /* NotoSans-OFL.txt */; };
+		28000050 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28000045 /* Montserrat-SemiBold.ttf */; };
+		28000051 /* NotoSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28000047 /* NotoSans-Regular.ttf */; };
+		28000052 /* NotoSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28000049 /* NotoSans-Medium.ttf */; };
+		28000053 /* NotoSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2800004B /* NotoSans-SemiBold.ttf */; };
+		28000054 /* Montserrat-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2800004D /* Montserrat-OFL.txt */; };
+		28000055 /* NotoSans-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2800004F /* NotoSans-OFL.txt */; };
+		28000056 /* TypographySystemTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000057 /* TypographySystemTests.swift */; };
+		2800005B /* ScrollingoIcons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2800005C /* ScrollingoIcons.swift */; };
+		2800005D /* ScrollingoIcons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2800005C /* ScrollingoIcons.swift */; };
+		28000060 /* Vocabulary/VocabularySearchNormalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000061 /* Vocabulary/VocabularySearchNormalizer.swift */; };
+		28000062 /* Shortcuts/ScrollingoAppShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000064 /* Shortcuts/ScrollingoAppShortcuts.swift */; };
+		28000063 /* Shortcuts/ScrollingoAppShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000064 /* Shortcuts/ScrollingoAppShortcuts.swift */; };
+		28000065 /* V61MicListeningSearchNotificationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28000066 /* V61MicListeningSearchNotificationTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		21000020 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20000100 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 20000050;
+			remoteInfo = VocabShield;
+		};
+		22000020 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20000100 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22000050;
+			remoteInfo = DeviceActivityMonitorExtension;
+		};
+		23000020 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20000100 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 23000050;
+			remoteInfo = ShieldConfigurationExtension;
+		};
+		24000020 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20000100 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 24000050;
+			remoteInfo = ShieldActionExtension;
+		};
+		25000020 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20000100 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 25000050;
+			remoteInfo = ScrollingoWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		200000FA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				22000003 /* DeviceActivityMonitorExtension.appex in Embed Foundation Extensions */,
+				23000003 /* ShieldConfigurationExtension.appex in Embed Foundation Extensions */,
+				24000003 /* ShieldActionExtension.appex in Embed Foundation Extensions */,
+				25000025 /* ScrollingoWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		20000011 /* VocabShieldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabShieldApp.swift; sourceTree = "<group>"; };
+		20000012 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		20000013 /* AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTab.swift; sourceTree = "<group>"; };
+		20000014 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		20000015 /* VocabularyWord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyWord.swift; sourceTree = "<group>"; };
+		20000016 /* VocabularyTopic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyTopic.swift; sourceTree = "<group>"; };
+		20000017 /* ReviewRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewRecord.swift; sourceTree = "<group>"; };
+		20000018 /* AppLimitRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLimitRule.swift; sourceTree = "<group>"; };
+		20000019 /* NotificationPreference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPreference.swift; sourceTree = "<group>"; };
+		2000001A /* Persistence/DatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence/DatabaseService.swift; sourceTree = "<group>"; };
+		2000001B /* Home/HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home/HomeView.swift; sourceTree = "<group>"; };
+		2000001E /* Limits/LimitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Limits/LimitsView.swift; sourceTree = "<group>"; };
+		2000001F /* Settings/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings/SettingsView.swift; sourceTree = "<group>"; };
+		20000020 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		20000021 /* VocabShield.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VocabShield.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2000003A /* Audio/AudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audio/AudioService.swift; sourceTree = "<group>"; };
+		2000003B /* Vocabulary/AddWordSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vocabulary/AddWordSheet.swift; sourceTree = "<group>"; };
+		2000003C /* Vocabulary/EditWordSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vocabulary/EditWordSheet.swift; sourceTree = "<group>"; };
+		2000003D /* Vocabulary/WordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vocabulary/WordDetailView.swift; sourceTree = "<group>"; };
+		20000081 /* SRS/SRSEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SRS/SRSEngine.swift; sourceTree = "<group>"; };
+		20000083 /* Quiz/QuizEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quiz/QuizEngine.swift; sourceTree = "<group>"; };
+		20000085 /* Practice/QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Practice/QuizView.swift; sourceTree = "<group>"; };
+		20000091 /* Notification/NotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notification/NotificationScheduler.swift; sourceTree = "<group>"; };
+		20000093 /* Notification/NotificationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notification/NotificationDelegate.swift; sourceTree = "<group>"; };
+		200000A1 /* ScreenTime/ScreenTimeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/ScreenTimeManager.swift; sourceTree = "<group>"; };
+		200000A3 /* ScreenTime/ScreenTimeMonitoringCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/ScreenTimeMonitoringCoordinator.swift; sourceTree = "<group>"; };
+		200000B1 /* ScreenTime/UnlockSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/UnlockSessionManager.swift; sourceTree = "<group>"; };
+		200000B3 /* ScreenTime/EmergencyExitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/EmergencyExitManager.swift; sourceTree = "<group>"; };
+		200000D1 /* ScreenTime/ShieldConfigurationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/ShieldConfigurationService.swift; sourceTree = "<group>"; };
+		200000D3 /* ScreenTime/DeviceActivityMonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/DeviceActivityMonitorService.swift; sourceTree = "<group>"; };
+		200000D5 /* Widget/WordOfTheDayWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Widget/WordOfTheDayWidgetView.swift; sourceTree = "<group>"; };
+		200000D7 /* Vocabulary/VocabularyIllustrationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vocabulary/VocabularyIllustrationService.swift; sourceTree = "<group>"; };
+		200000D9 /* Persistence/ForumFlashImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence/ForumFlashImporter.swift; sourceTree = "<group>"; };
+		200000E1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		200000E2 /* UnlockSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockSession.swift; sourceTree = "<group>"; };
+		200000E4 /* Limits/EditAppLimitSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Limits/EditAppLimitSheet.swift; sourceTree = "<group>"; };
+		200000E9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		200000EA /* VocabShield.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VocabShield.entitlements; sourceTree = "<group>"; };
+		200000EB /* ScreenTime/SharedScreenTimeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/SharedScreenTimeStore.swift; sourceTree = "<group>"; };
+		200000EF /* ScreenTime/DeviceActivityMonitorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/DeviceActivityMonitorExtension.swift; sourceTree = "<group>"; };
+		200000F1 /* Persistence/SampleVocabularySeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence/SampleVocabularySeeder.swift; sourceTree = "<group>"; };
+		200000F5 /* ScreenTime/ShieldConfigurationExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/ShieldConfigurationExtension.swift; sourceTree = "<group>"; };
+		200000F7 /* ScreenTime/ShieldActionExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime/ShieldActionExtension.swift; sourceTree = "<group>"; };
+		20000A01 /* forumflash-cities-urban-life.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-cities-urban-life.csv"; sourceTree = "<group>"; };
+		20000A02 /* forumflash-crime-justice.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-crime-justice.csv"; sourceTree = "<group>"; };
+		20000A03 /* forumflash-culture-heritage.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-culture-heritage.csv"; sourceTree = "<group>"; };
+		20000A04 /* forumflash-economy-consumerism.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-economy-consumerism.csv"; sourceTree = "<group>"; };
+		20000A05 /* forumflash-education-learning.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-education-learning.csv"; sourceTree = "<group>"; };
+		20000A06 /* forumflash-energy-resources.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-energy-resources.csv"; sourceTree = "<group>"; };
+		20000A07 /* forumflash-environment-climate.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-environment-climate.csv"; sourceTree = "<group>"; };
+		20000A08 /* forumflash-equality-social-change.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-equality-social-change.csv"; sourceTree = "<group>"; };
+		20000A09 /* forumflash-family-children.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-family-children.csv"; sourceTree = "<group>"; };
+		20000A10 /* forumflash-food-agriculture.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-food-agriculture.csv"; sourceTree = "<group>"; };
+		20000A11 /* forumflash-globalisation-trade.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-globalisation-trade.csv"; sourceTree = "<group>"; };
+		20000A12 /* forumflash-government-policy.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-government-policy.csv"; sourceTree = "<group>"; };
+		20000A13 /* forumflash-health-well-being.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-health-well-being.csv"; sourceTree = "<group>"; };
+		20000A14 /* forumflash-housing-communities.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-housing-communities.csv"; sourceTree = "<group>"; };
+		20000A15 /* forumflash-language-communication.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-language-communication.csv"; sourceTree = "<group>"; };
+		20000A16 /* forumflash-media-advertising.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-media-advertising.csv"; sourceTree = "<group>"; };
+		20000A17 /* forumflash-oceans-water.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-oceans-water.csv"; sourceTree = "<group>"; };
+		20000A18 /* forumflash-personal-finance-household-life.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-personal-finance-household-life.csv"; sourceTree = "<group>"; };
+		20000A19 /* forumflash-population-migration.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-population-migration.csv"; sourceTree = "<group>"; };
+		20000A20 /* forumflash-science-research.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-science-research.csv"; sourceTree = "<group>"; };
+		20000A21 /* forumflash-sport-active-lifestyles.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-sport-active-lifestyles.csv"; sourceTree = "<group>"; };
+		20000A22 /* forumflash-technology-digital-life.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-technology-digital-life.csv"; sourceTree = "<group>"; };
+		20000A23 /* forumflash-tourism-travel.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-tourism-travel.csv"; sourceTree = "<group>"; };
+		20000A24 /* forumflash-transport-mobility.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-transport-mobility.csv"; sourceTree = "<group>"; };
+		20000A25 /* forumflash-work-employment.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "forumflash-work-employment.csv"; sourceTree = "<group>"; };
+		20000A26 /* Audio/quiz_correct.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Audio/quiz_correct.wav; sourceTree = "<group>"; };
+		20000A27 /* Audio/quiz_incorrect.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Audio/quiz_incorrect.wav; sourceTree = "<group>"; };
+		21000011 /* DatabaseServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseServiceTests.swift; sourceTree = "<group>"; };
+		21000012 /* DesignSystemTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystemTests.swift; sourceTree = "<group>"; };
+		21000013 /* NavigationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationTests.swift; sourceTree = "<group>"; };
+		21000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		21000015 /* VocabShieldTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VocabShieldTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		21000016 /* VocabularyCRUDTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyCRUDTests.swift; sourceTree = "<group>"; };
+		21000081 /* SRSEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SRSEngineTests.swift; sourceTree = "<group>"; };
+		21000083 /* QuizEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizEngineTests.swift; sourceTree = "<group>"; };
+		21000091 /* NotificationSchedulerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSchedulerTests.swift; sourceTree = "<group>"; };
+		210000A1 /* ScreenTimeManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeManagerTests.swift; sourceTree = "<group>"; };
+		210000B1 /* UnlockSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockSessionTests.swift; sourceTree = "<group>"; };
+		210000D1 /* WidgetProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetProviderTests.swift; sourceTree = "<group>"; };
+		210000D3 /* ShieldConfigurationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldConfigurationTests.swift; sourceTree = "<group>"; };
+		210000F1 /* SampleVocabularySeederTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleVocabularySeederTests.swift; sourceTree = "<group>"; };
+		22000010 /* DeviceActivityMonitorExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DeviceActivityMonitorExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		23000010 /* ShieldConfigurationExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShieldConfigurationExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		24000010 /* ShieldActionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShieldActionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		25000011 /* Widget/ScrollingoWidgetShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Widget/ScrollingoWidgetShared.swift; sourceTree = "<group>"; };
+		25000012 /* Persistence/DailyGoalAndCloudSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence/DailyGoalAndCloudSyncService.swift; sourceTree = "<group>"; };
+		25000013 /* Practice/QuickAudioReviewSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Practice/QuickAudioReviewSheet.swift; sourceTree = "<group>"; };
+		25000023 /* Extensions/ScrollingoWidgetExtension/ScrollingoWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions/ScrollingoWidgetExtension/ScrollingoWidgetBundle.swift; sourceTree = "<group>"; };
+		25000024 /* ScrollingoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScrollingoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		26000011 /* AvatarComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarComponents.swift; sourceTree = "<group>"; };
+		26000012 /* OnboardingAndTour.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingAndTour.swift; sourceTree = "<group>"; };
+		26000013 /* Persistence/AccountAuthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence/AccountAuthModels.swift; sourceTree = "<group>"; };
+		26000014 /* Persistence/AccountSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence/AccountSessionManager.swift; sourceTree = "<group>"; };
+		26000015 /* Persistence/FirebaseOAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence/FirebaseOAuthService.swift; sourceTree = "<group>"; };
+		26000016 /* Persistence/AvatarStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence/AvatarStorageService.swift; sourceTree = "<group>"; };
+		26000017 /* Home/CollectionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home/CollectionDetailView.swift; sourceTree = "<group>"; };
+		26000018 /* Home/CollectionSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home/CollectionSheets.swift; sourceTree = "<group>"; };
+		26000019 /* Home/FirstTimeOnboardingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home/FirstTimeOnboardingSheet.swift; sourceTree = "<group>"; };
+		2600001B /* Settings/AccountAuthSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings/AccountAuthSheets.swift; sourceTree = "<group>"; };
+		2600001C /* Practice/QuizComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Practice/QuizComponents.swift; sourceTree = "<group>"; };
+		2600001D /* Practice/NewWordFamiliarizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Practice/NewWordFamiliarizationView.swift; sourceTree = "<group>"; };
+		2600001E /* Practice/ThreeStageLearningSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Practice/ThreeStageLearningSessionView.swift; sourceTree = "<group>"; };
+		2600001F /* Quiz/CollectionLevelPartitioner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quiz/CollectionLevelPartitioner.swift; sourceTree = "<group>"; };
+		27000011 /* Persistence/ScrollingoKeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence/ScrollingoKeychainStore.swift; sourceTree = "<group>"; };
+		27000012 /* SprintASecurityAndSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SprintASecurityAndSyncTests.swift; sourceTree = "<group>"; };
+		27000013 /* Extensions/PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Extensions/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		27000032 /* SprintBLearningAudioScreenTimeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SprintBLearningAudioScreenTimeTests.swift; sourceTree = "<group>"; };
+		27000042 /* SprintCUXNotificationsPerformanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SprintCUXNotificationsPerformanceTests.swift; sourceTree = "<group>"; };
+		28000002 /* LearningEngine/AnswerEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/AnswerEvaluator.swift; sourceTree = "<group>"; };
+		28000004 /* LearningEngine/SRSScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/SRSScheduler.swift; sourceTree = "<group>"; };
+		28000006 /* LearningEngine/ContextSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/ContextSelector.swift; sourceTree = "<group>"; };
+		28000008 /* LearningEngine/WordSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/WordSelector.swift; sourceTree = "<group>"; };
+		2800000A /* LearningEngine/SessionPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/SessionPlanner.swift; sourceTree = "<group>"; };
+		2800000C /* LearningEngine/VocabularyDataAuditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/VocabularyDataAuditor.swift; sourceTree = "<group>"; };
+		2800000E /* LearningEngineV2Phase1Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngineV2Phase1Tests.swift; sourceTree = "<group>"; };
+		28000012 /* LearningEngine/SkillTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/SkillTracker.swift; sourceTree = "<group>"; };
+		28000014 /* LearningEngine/ExerciseSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/ExerciseSelector.swift; sourceTree = "<group>"; };
+		28000016 /* LearningEngine/ReviewBacklogManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/ReviewBacklogManager.swift; sourceTree = "<group>"; };
+		28000018 /* LearningEngine/LearningAnalytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/LearningAnalytics.swift; sourceTree = "<group>"; };
+		2800001A /* LearningEngineV2Phase2Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngineV2Phase2Tests.swift; sourceTree = "<group>"; };
+		28000022 /* LearningEngine/ExtendedExampleBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/ExtendedExampleBank.swift; sourceTree = "<group>"; };
+		28000024 /* LearningEngine/CollocationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/CollocationEngine.swift; sourceTree = "<group>"; };
+		28000026 /* LearningEngine/MultiSenseCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/MultiSenseCoordinator.swift; sourceTree = "<group>"; };
+		28000028 /* LearningEngine/FSRSScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/FSRSScheduler.swift; sourceTree = "<group>"; };
+		2800002A /* LearningEngineV2Phase3Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngineV2Phase3Tests.swift; sourceTree = "<group>"; };
+		28000032 /* LearningEngine/LexicalMetadataResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine/LexicalMetadataResolver.swift; sourceTree = "<group>"; };
+		28000034 /* NewWordLexicalIPAAudioTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewWordLexicalIPAAudioTests.swift; sourceTree = "<group>"; };
+		28000042 /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		28000045 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
+		28000047 /* NotoSans-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NotoSans-Regular.ttf"; sourceTree = "<group>"; };
+		28000049 /* NotoSans-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NotoSans-Medium.ttf"; sourceTree = "<group>"; };
+		2800004B /* NotoSans-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NotoSans-SemiBold.ttf"; sourceTree = "<group>"; };
+		2800004D /* Montserrat-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Montserrat-OFL.txt"; sourceTree = "<group>"; };
+		2800004F /* NotoSans-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "NotoSans-OFL.txt"; sourceTree = "<group>"; };
+		28000057 /* TypographySystemTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypographySystemTests.swift; sourceTree = "<group>"; };
+		2800005C /* ScrollingoIcons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollingoIcons.swift; sourceTree = "<group>"; };
+		28000061 /* Vocabulary/VocabularySearchNormalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vocabulary/VocabularySearchNormalizer.swift; sourceTree = "<group>"; };
+		28000064 /* Shortcuts/ScrollingoAppShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shortcuts/ScrollingoAppShortcuts.swift; sourceTree = "<group>"; };
+		28000066 /* V61MicListeningSearchNotificationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = V61MicListeningSearchNotificationTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		20000030 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		21000030 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		20000040 = {
+			isa = PBXGroup;
+			children = (
+				20000041 /* VocabShield */,
+				20000A00 /* Data */,
+				21000041 /* VocabShieldTests */,
+				20000042 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		20000041 /* VocabShield */ = {
+			isa = PBXGroup;
+			children = (
+				20000020 /* Info.plist */,
+				200000EA /* VocabShield.entitlements */,
+				200000E9 /* Assets.xcassets */,
+				200000E1 /* PrivacyInfo.xcprivacy */,
+				20000043 /* App */,
+				20000044 /* DesignSystem */,
+				20000045 /* Navigation */,
+				20000046 /* Models/Persistence */,
+				20000047 /* Services */,
+				20000048 /* Features */,
+				28000040 /* Resources/Fonts */,
+				25000023 /* Extensions/ScrollingoWidgetExtension/ScrollingoWidgetBundle.swift */,
+				27000013 /* Extensions/PrivacyInfo.xcprivacy */,
+			);
+			path = VocabShield;
+			sourceTree = "<group>";
+		};
+		20000042 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20000021 /* VocabShield.app */,
+				22000010 /* DeviceActivityMonitorExtension.appex */,
+				23000010 /* ShieldConfigurationExtension.appex */,
+				24000010 /* ShieldActionExtension.appex */,
+				25000024 /* ScrollingoWidgetExtension.appex */,
+				21000015 /* VocabShieldTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		20000043 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				20000011 /* VocabShieldApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		20000044 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				28000042 /* AppTypography.swift */,
+				2800005C /* ScrollingoIcons.swift */,
+				20000012 /* Theme.swift */,
+				26000011 /* AvatarComponents.swift */,
+				26000012 /* OnboardingAndTour.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		20000045 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				20000013 /* AppTab.swift */,
+				20000014 /* MainTabView.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		20000046 /* Models/Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				20000015 /* VocabularyWord.swift */,
+				20000016 /* VocabularyTopic.swift */,
+				20000017 /* ReviewRecord.swift */,
+				20000018 /* AppLimitRule.swift */,
+				200000E2 /* UnlockSession.swift */,
+				20000019 /* NotificationPreference.swift */,
+			);
+			path = Models/Persistence;
+			sourceTree = "<group>";
+		};
+		20000047 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2000001A /* Persistence/DatabaseService.swift */,
+				26000013 /* Persistence/AccountAuthModels.swift */,
+				26000014 /* Persistence/AccountSessionManager.swift */,
+				26000015 /* Persistence/FirebaseOAuthService.swift */,
+				26000016 /* Persistence/AvatarStorageService.swift */,
+				25000012 /* Persistence/DailyGoalAndCloudSyncService.swift */,
+				27000011 /* Persistence/ScrollingoKeychainStore.swift */,
+				200000F1 /* Persistence/SampleVocabularySeeder.swift */,
+				200000D9 /* Persistence/ForumFlashImporter.swift */,
+				2000003A /* Audio/AudioService.swift */,
+				20000A26 /* Audio/quiz_correct.wav */,
+				20000A27 /* Audio/quiz_incorrect.wav */,
+				20000081 /* SRS/SRSEngine.swift */,
+				28000002 /* LearningEngine/AnswerEvaluator.swift */,
+				28000004 /* LearningEngine/SRSScheduler.swift */,
+				28000006 /* LearningEngine/ContextSelector.swift */,
+				28000008 /* LearningEngine/WordSelector.swift */,
+				2800000A /* LearningEngine/SessionPlanner.swift */,
+				2800000C /* LearningEngine/VocabularyDataAuditor.swift */,
+				28000012 /* LearningEngine/SkillTracker.swift */,
+				28000014 /* LearningEngine/ExerciseSelector.swift */,
+				28000016 /* LearningEngine/ReviewBacklogManager.swift */,
+				28000018 /* LearningEngine/LearningAnalytics.swift */,
+				28000022 /* LearningEngine/ExtendedExampleBank.swift */,
+				28000024 /* LearningEngine/CollocationEngine.swift */,
+				28000026 /* LearningEngine/MultiSenseCoordinator.swift */,
+				28000028 /* LearningEngine/FSRSScheduler.swift */,
+				28000032 /* LearningEngine/LexicalMetadataResolver.swift */,
+				20000083 /* Quiz/QuizEngine.swift */,
+				2600001F /* Quiz/CollectionLevelPartitioner.swift */,
+				200000D7 /* Vocabulary/VocabularyIllustrationService.swift */,
+				28000061 /* Vocabulary/VocabularySearchNormalizer.swift */,
+				28000064 /* Shortcuts/ScrollingoAppShortcuts.swift */,
+				25000011 /* Widget/ScrollingoWidgetShared.swift */,
+				20000091 /* Notification/NotificationScheduler.swift */,
+				20000093 /* Notification/NotificationDelegate.swift */,
+				200000A1 /* ScreenTime/ScreenTimeManager.swift */,
+				200000A3 /* ScreenTime/ScreenTimeMonitoringCoordinator.swift */,
+				200000B1 /* ScreenTime/UnlockSessionManager.swift */,
+				200000B3 /* ScreenTime/EmergencyExitManager.swift */,
+				200000D1 /* ScreenTime/ShieldConfigurationService.swift */,
+				200000D3 /* ScreenTime/DeviceActivityMonitorService.swift */,
+				200000EB /* ScreenTime/SharedScreenTimeStore.swift */,
+				200000EF /* ScreenTime/DeviceActivityMonitorExtension.swift */,
+				200000F5 /* ScreenTime/ShieldConfigurationExtension.swift */,
+				200000F7 /* ScreenTime/ShieldActionExtension.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		20000048 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				2000001B /* Home/HomeView.swift */,
+				26000017 /* Home/CollectionDetailView.swift */,
+				26000018 /* Home/CollectionSheets.swift */,
+				26000019 /* Home/FirstTimeOnboardingSheet.swift */,
+				2000003B /* Vocabulary/AddWordSheet.swift */,
+				2000003C /* Vocabulary/EditWordSheet.swift */,
+				2000003D /* Vocabulary/WordDetailView.swift */,
+				2600001C /* Practice/QuizComponents.swift */,
+				20000085 /* Practice/QuizView.swift */,
+				2600001D /* Practice/NewWordFamiliarizationView.swift */,
+				2600001E /* Practice/ThreeStageLearningSessionView.swift */,
+				25000013 /* Practice/QuickAudioReviewSheet.swift */,
+				2000001E /* Limits/LimitsView.swift */,
+				200000E4 /* Limits/EditAppLimitSheet.swift */,
+				2000001F /* Settings/SettingsView.swift */,
+				2600001B /* Settings/AccountAuthSheets.swift */,
+				200000D5 /* Widget/WordOfTheDayWidgetView.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		20000A00 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				20000A01 /* forumflash-cities-urban-life.csv */,
+				20000A02 /* forumflash-crime-justice.csv */,
+				20000A03 /* forumflash-culture-heritage.csv */,
+				20000A04 /* forumflash-economy-consumerism.csv */,
+				20000A05 /* forumflash-education-learning.csv */,
+				20000A06 /* forumflash-energy-resources.csv */,
+				20000A07 /* forumflash-environment-climate.csv */,
+				20000A08 /* forumflash-equality-social-change.csv */,
+				20000A09 /* forumflash-family-children.csv */,
+				20000A10 /* forumflash-food-agriculture.csv */,
+				20000A11 /* forumflash-globalisation-trade.csv */,
+				20000A12 /* forumflash-government-policy.csv */,
+				20000A13 /* forumflash-health-well-being.csv */,
+				20000A14 /* forumflash-housing-communities.csv */,
+				20000A15 /* forumflash-language-communication.csv */,
+				20000A16 /* forumflash-media-advertising.csv */,
+				20000A17 /* forumflash-oceans-water.csv */,
+				20000A18 /* forumflash-personal-finance-household-life.csv */,
+				20000A19 /* forumflash-population-migration.csv */,
+				20000A20 /* forumflash-science-research.csv */,
+				20000A21 /* forumflash-sport-active-lifestyles.csv */,
+				20000A22 /* forumflash-technology-digital-life.csv */,
+				20000A23 /* forumflash-tourism-travel.csv */,
+				20000A24 /* forumflash-transport-mobility.csv */,
+				20000A25 /* forumflash-work-employment.csv */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		21000041 /* VocabShieldTests */ = {
+			isa = PBXGroup;
+			children = (
+				21000014 /* Info.plist */,
+				21000011 /* DatabaseServiceTests.swift */,
+				210000F1 /* SampleVocabularySeederTests.swift */,
+				21000012 /* DesignSystemTests.swift */,
+				21000013 /* NavigationTests.swift */,
+				21000016 /* VocabularyCRUDTests.swift */,
+				21000081 /* SRSEngineTests.swift */,
+				21000083 /* QuizEngineTests.swift */,
+				21000091 /* NotificationSchedulerTests.swift */,
+				210000A1 /* ScreenTimeManagerTests.swift */,
+				210000B1 /* UnlockSessionTests.swift */,
+				210000D1 /* WidgetProviderTests.swift */,
+				210000D3 /* ShieldConfigurationTests.swift */,
+				27000012 /* SprintASecurityAndSyncTests.swift */,
+				27000032 /* SprintBLearningAudioScreenTimeTests.swift */,
+				27000042 /* SprintCUXNotificationsPerformanceTests.swift */,
+				2800000E /* LearningEngineV2Phase1Tests.swift */,
+				2800001A /* LearningEngineV2Phase2Tests.swift */,
+				2800002A /* LearningEngineV2Phase3Tests.swift */,
+				28000034 /* NewWordLexicalIPAAudioTests.swift */,
+				28000057 /* TypographySystemTests.swift */,
+				28000066 /* V61MicListeningSearchNotificationTests.swift */,
+			);
+			path = VocabShieldTests;
+			sourceTree = "<group>";
+		};
+		28000040 /* Resources/Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				28000045 /* Montserrat-SemiBold.ttf */,
+				28000047 /* NotoSans-Regular.ttf */,
+				28000049 /* NotoSans-Medium.ttf */,
+				2800004B /* NotoSans-SemiBold.ttf */,
+				2800004D /* Montserrat-OFL.txt */,
+				2800004F /* NotoSans-OFL.txt */,
+			);
+			path = Resources/Fonts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		20000050 /* VocabShield */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20000060 /* Build configuration list for PBXNativeTarget "VocabShield" */;
+			buildPhases = (
+				20000070 /* Sources */,
+				20000030 /* Frameworks */,
+				200000E7 /* Resources */,
+				200000FA /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				22000030 /* PBXTargetDependency */,
+				23000030 /* PBXTargetDependency */,
+				24000030 /* PBXTargetDependency */,
+				25000030 /* PBXTargetDependency */,
+			);
+			name = VocabShield;
+			productName = VocabShield;
+			productReference = 20000021 /* VocabShield.app */;
+			productType = "com.apple.product-type.application";
+		};
+		21000050 /* VocabShieldTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21000060 /* Build configuration list for PBXNativeTarget "VocabShieldTests" */;
+			buildPhases = (
+				21000070 /* Sources */,
+				21000030 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				21000080 /* PBXTargetDependency */,
+			);
+			name = VocabShieldTests;
+			productName = VocabShieldTests;
+			productReference = 21000015 /* VocabShieldTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		22000050 /* DeviceActivityMonitorExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22000060 /* Build configuration list for PBXNativeTarget "DeviceActivityMonitorExtension" */;
+			buildPhases = (
+				22000070 /* Sources */,
+				220000E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DeviceActivityMonitorExtension;
+			productName = DeviceActivityMonitorExtension;
+			productReference = 22000010 /* DeviceActivityMonitorExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		23000050 /* ShieldConfigurationExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23000060 /* Build configuration list for PBXNativeTarget "ShieldConfigurationExtension" */;
+			buildPhases = (
+				23000070 /* Sources */,
+				230000E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShieldConfigurationExtension;
+			productName = ShieldConfigurationExtension;
+			productReference = 23000010 /* ShieldConfigurationExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		24000050 /* ShieldActionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24000060 /* Build configuration list for PBXNativeTarget "ShieldActionExtension" */;
+			buildPhases = (
+				24000070 /* Sources */,
+				240000E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShieldActionExtension;
+			productName = ShieldActionExtension;
+			productReference = 24000010 /* ShieldActionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		25000050 /* ScrollingoWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25000060 /* Build configuration list for PBXNativeTarget "ScrollingoWidgetExtension" */;
+			buildPhases = (
+				25000070 /* Sources */,
+				250000E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScrollingoWidgetExtension;
+			productName = ScrollingoWidgetExtension;
+			productReference = 25000024 /* ScrollingoWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		20000100 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					20000050 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					21000050 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 20000050;
+					};
+					25000050 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 20000110 /* Build configuration list for PBXProject "VocabShield" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 20000040;
+			productRefGroup = 20000042 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				20000050 /* VocabShield */,
+				21000050 /* VocabShieldTests */,
+				22000050 /* DeviceActivityMonitorExtension */,
+				23000050 /* ShieldConfigurationExtension */,
+				24000050 /* ShieldActionExtension */,
+				25000050 /* ScrollingoWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		200000E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				200000E8 /* Assets.xcassets in Resources */,
+				20000B01 /* forumflash-cities-urban-life.csv in Resources */,
+				20000B02 /* forumflash-crime-justice.csv in Resources */,
+				20000B03 /* forumflash-culture-heritage.csv in Resources */,
+				20000B04 /* forumflash-economy-consumerism.csv in Resources */,
+				20000B05 /* forumflash-education-learning.csv in Resources */,
+				20000B06 /* forumflash-energy-resources.csv in Resources */,
+				20000B07 /* forumflash-environment-climate.csv in Resources */,
+				20000B08 /* forumflash-equality-social-change.csv in Resources */,
+				20000B09 /* forumflash-family-children.csv in Resources */,
+				20000B10 /* forumflash-food-agriculture.csv in Resources */,
+				20000B11 /* forumflash-globalisation-trade.csv in Resources */,
+				20000B12 /* forumflash-government-policy.csv in Resources */,
+				20000B13 /* forumflash-health-well-being.csv in Resources */,
+				20000B14 /* forumflash-housing-communities.csv in Resources */,
+				20000B15 /* forumflash-language-communication.csv in Resources */,
+				20000B16 /* forumflash-media-advertising.csv in Resources */,
+				20000B17 /* forumflash-oceans-water.csv in Resources */,
+				20000B18 /* forumflash-personal-finance-household-life.csv in Resources */,
+				20000B19 /* forumflash-population-migration.csv in Resources */,
+				20000B20 /* forumflash-science-research.csv in Resources */,
+				20000B21 /* forumflash-sport-active-lifestyles.csv in Resources */,
+				20000B22 /* forumflash-technology-digital-life.csv in Resources */,
+				20000B23 /* forumflash-tourism-travel.csv in Resources */,
+				20000B24 /* forumflash-transport-mobility.csv in Resources */,
+				20000B25 /* forumflash-work-employment.csv in Resources */,
+				20000B26 /* Audio/quiz_correct.wav in Resources */,
+				20000B27 /* Audio/quiz_incorrect.wav in Resources */,
+				20000B28 /* PrivacyInfo.xcprivacy in Resources */,
+				28000044 /* Montserrat-SemiBold.ttf in Resources */,
+				28000046 /* NotoSans-Regular.ttf in Resources */,
+				28000048 /* NotoSans-Medium.ttf in Resources */,
+				2800004A /* NotoSans-SemiBold.ttf in Resources */,
+				2800004C /* Montserrat-OFL.txt in Resources */,
+				2800004E /* NotoSans-OFL.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		220000E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27000021 /* Extensions/PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		230000E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27000022 /* Extensions/PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		240000E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27000023 /* Extensions/PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		250000E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27000024 /* Extensions/PrivacyInfo.xcprivacy in Resources */,
+				28000050 /* Montserrat-SemiBold.ttf in Resources */,
+				28000051 /* NotoSans-Regular.ttf in Resources */,
+				28000052 /* NotoSans-Medium.ttf in Resources */,
+				28000053 /* NotoSans-SemiBold.ttf in Resources */,
+				28000054 /* Montserrat-OFL.txt in Resources */,
+				28000055 /* NotoSans-OFL.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		20000070 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20000001 /* VocabShieldApp.swift in Sources */,
+				28000041 /* AppTypography.swift in Sources */,
+				2800005B /* ScrollingoIcons.swift in Sources */,
+				20000002 /* Theme.swift in Sources */,
+				20000003 /* AppTab.swift in Sources */,
+				20000004 /* MainTabView.swift in Sources */,
+				20000005 /* VocabularyWord.swift in Sources */,
+				20000006 /* VocabularyTopic.swift in Sources */,
+				20000007 /* ReviewRecord.swift in Sources */,
+				20000008 /* AppLimitRule.swift in Sources */,
+				200000E3 /* UnlockSession.swift in Sources */,
+				20000009 /* NotificationPreference.swift in Sources */,
+				2000000A /* Persistence/DatabaseService.swift in Sources */,
+				200000F2 /* Persistence/SampleVocabularySeeder.swift in Sources */,
+				2000000B /* Home/HomeView.swift in Sources */,
+				2000000E /* Limits/LimitsView.swift in Sources */,
+				200000E5 /* Limits/EditAppLimitSheet.swift in Sources */,
+				2000000F /* Settings/SettingsView.swift in Sources */,
+				2000002A /* Audio/AudioService.swift in Sources */,
+				2000002B /* Vocabulary/AddWordSheet.swift in Sources */,
+				2000002C /* Vocabulary/EditWordSheet.swift in Sources */,
+				2000002D /* Vocabulary/WordDetailView.swift in Sources */,
+				20000082 /* SRS/SRSEngine.swift in Sources */,
+				20000084 /* Quiz/QuizEngine.swift in Sources */,
+				20000086 /* Practice/QuizView.swift in Sources */,
+				20000092 /* Notification/NotificationScheduler.swift in Sources */,
+				20000094 /* Notification/NotificationDelegate.swift in Sources */,
+				200000A2 /* ScreenTime/ScreenTimeManager.swift in Sources */,
+				200000A4 /* ScreenTime/ScreenTimeMonitoringCoordinator.swift in Sources */,
+				200000B2 /* ScreenTime/UnlockSessionManager.swift in Sources */,
+				200000B4 /* ScreenTime/EmergencyExitManager.swift in Sources */,
+				200000D2 /* ScreenTime/ShieldConfigurationService.swift in Sources */,
+				200000D4 /* ScreenTime/DeviceActivityMonitorService.swift in Sources */,
+				200000EC /* ScreenTime/SharedScreenTimeStore.swift in Sources */,
+				200000F4 /* ScreenTime/DeviceActivityMonitorExtension.swift in Sources */,
+				200000F6 /* ScreenTime/ShieldConfigurationExtension.swift in Sources */,
+				200000F8 /* ScreenTime/ShieldActionExtension.swift in Sources */,
+				200000D6 /* Widget/WordOfTheDayWidgetView.swift in Sources */,
+				25000001 /* Widget/ScrollingoWidgetShared.swift in Sources */,
+				25000002 /* Persistence/DailyGoalAndCloudSyncService.swift in Sources */,
+				25000003 /* Practice/QuickAudioReviewSheet.swift in Sources */,
+				200000D8 /* Vocabulary/VocabularyIllustrationService.swift in Sources */,
+				200000DA /* Persistence/ForumFlashImporter.swift in Sources */,
+				26000001 /* AvatarComponents.swift in Sources */,
+				26000002 /* OnboardingAndTour.swift in Sources */,
+				26000003 /* Persistence/AccountAuthModels.swift in Sources */,
+				26000004 /* Persistence/AccountSessionManager.swift in Sources */,
+				26000005 /* Persistence/FirebaseOAuthService.swift in Sources */,
+				26000006 /* Persistence/AvatarStorageService.swift in Sources */,
+				26000007 /* Home/CollectionDetailView.swift in Sources */,
+				26000008 /* Home/CollectionSheets.swift in Sources */,
+				26000009 /* Home/FirstTimeOnboardingSheet.swift in Sources */,
+				2600000B /* Settings/AccountAuthSheets.swift in Sources */,
+				2600000C /* Practice/QuizComponents.swift in Sources */,
+				2600000D /* Practice/NewWordFamiliarizationView.swift in Sources */,
+				2600000E /* Practice/ThreeStageLearningSessionView.swift in Sources */,
+				2600000F /* Quiz/CollectionLevelPartitioner.swift in Sources */,
+				28000060 /* Vocabulary/VocabularySearchNormalizer.swift in Sources */,
+				28000062 /* Shortcuts/ScrollingoAppShortcuts.swift in Sources */,
+				27000001 /* Persistence/ScrollingoKeychainStore.swift in Sources */,
+				28000001 /* LearningEngine/AnswerEvaluator.swift in Sources */,
+				28000003 /* LearningEngine/SRSScheduler.swift in Sources */,
+				28000005 /* LearningEngine/ContextSelector.swift in Sources */,
+				28000007 /* LearningEngine/WordSelector.swift in Sources */,
+				28000009 /* LearningEngine/SessionPlanner.swift in Sources */,
+				2800000B /* LearningEngine/VocabularyDataAuditor.swift in Sources */,
+				28000011 /* LearningEngine/SkillTracker.swift in Sources */,
+				28000013 /* LearningEngine/ExerciseSelector.swift in Sources */,
+				28000015 /* LearningEngine/ReviewBacklogManager.swift in Sources */,
+				28000017 /* LearningEngine/LearningAnalytics.swift in Sources */,
+				28000021 /* LearningEngine/ExtendedExampleBank.swift in Sources */,
+				28000023 /* LearningEngine/CollocationEngine.swift in Sources */,
+				28000025 /* LearningEngine/MultiSenseCoordinator.swift in Sources */,
+				28000027 /* LearningEngine/FSRSScheduler.swift in Sources */,
+				28000031 /* LearningEngine/LexicalMetadataResolver.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		21000070 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21000001 /* DatabaseServiceTests.swift in Sources */,
+				210000F2 /* SampleVocabularySeederTests.swift in Sources */,
+				21000002 /* DesignSystemTests.swift in Sources */,
+				21000003 /* NavigationTests.swift in Sources */,
+				21000004 /* VocabularyCRUDTests.swift in Sources */,
+				21000082 /* SRSEngineTests.swift in Sources */,
+				21000084 /* QuizEngineTests.swift in Sources */,
+				21000092 /* NotificationSchedulerTests.swift in Sources */,
+				210000A2 /* ScreenTimeManagerTests.swift in Sources */,
+				210000B2 /* UnlockSessionTests.swift in Sources */,
+				210000D2 /* WidgetProviderTests.swift in Sources */,
+				210000D4 /* ShieldConfigurationTests.swift in Sources */,
+				27000002 /* SprintASecurityAndSyncTests.swift in Sources */,
+				27000031 /* SprintBLearningAudioScreenTimeTests.swift in Sources */,
+				27000041 /* SprintCUXNotificationsPerformanceTests.swift in Sources */,
+				2800000D /* LearningEngineV2Phase1Tests.swift in Sources */,
+				28000019 /* LearningEngineV2Phase2Tests.swift in Sources */,
+				28000029 /* LearningEngineV2Phase3Tests.swift in Sources */,
+				28000033 /* NewWordLexicalIPAAudioTests.swift in Sources */,
+				28000056 /* TypographySystemTests.swift in Sources */,
+				28000065 /* V61MicListeningSearchNotificationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22000070 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22000001 /* ScreenTime/DeviceActivityMonitorExtension.swift in Sources */,
+				22000002 /* ScreenTime/SharedScreenTimeStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23000070 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23000001 /* ScreenTime/ShieldConfigurationExtension.swift in Sources */,
+				23000002 /* ScreenTime/SharedScreenTimeStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24000070 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24000001 /* ScreenTime/ShieldActionExtension.swift in Sources */,
+				24000002 /* ScreenTime/SharedScreenTimeStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25000070 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28000043 /* AppTypography.swift in Sources */,
+				2800005D /* ScrollingoIcons.swift in Sources */,
+				25000021 /* Extensions/ScrollingoWidgetExtension/ScrollingoWidgetBundle.swift in Sources */,
+				25000022 /* Widget/ScrollingoWidgetShared.swift in Sources */,
+				28000063 /* Shortcuts/ScrollingoAppShortcuts.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		21000080 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 20000050 /* VocabShield */;
+			targetProxy = 21000020 /* PBXContainerItemProxy */;
+		};
+		22000030 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 22000050 /* DeviceActivityMonitorExtension */;
+			targetProxy = 22000020 /* PBXContainerItemProxy */;
+		};
+		23000030 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 23000050 /* ShieldConfigurationExtension */;
+			targetProxy = 23000020 /* PBXContainerItemProxy */;
+		};
+		24000030 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 24000050 /* ShieldActionExtension */;
+			targetProxy = 24000020 /* PBXContainerItemProxy */;
+		};
+		25000030 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 25000050 /* ScrollingoWidgetExtension */;
+			targetProxy = 25000020 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		20000120 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = 2HLF6M4TZ5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		20000121 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = 2HLF6M4TZ5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		20000122 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ScrollingoIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/VocabShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Scrollingo;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		20000123 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ScrollingoIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/VocabShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Scrollingo;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		21000122 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShieldTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.apptests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VocabShield.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VocabShield";
+			};
+			name = Debug;
+		};
+		21000123 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShieldTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.apptests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VocabShield.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VocabShield";
+			};
+			name = Release;
+		};
+		22000122 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/Extensions/DeviceActivityMonitorExtension/DeviceActivityMonitorExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Extensions/DeviceActivityMonitorExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app.DeviceActivityMonitorExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		22000123 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/Extensions/DeviceActivityMonitorExtension/DeviceActivityMonitorExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Extensions/DeviceActivityMonitorExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app.DeviceActivityMonitorExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		23000122 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/Extensions/ShieldConfigurationExtension/ShieldConfigurationExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Extensions/ShieldConfigurationExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app.ShieldConfigurationExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		23000123 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/Extensions/ShieldConfigurationExtension/ShieldConfigurationExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Extensions/ShieldConfigurationExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app.ShieldConfigurationExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		24000122 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/Extensions/ShieldActionExtension/ShieldActionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Extensions/ShieldActionExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app.ShieldActionExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		24000123 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/Extensions/ShieldActionExtension/ShieldActionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Extensions/ShieldActionExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app.ShieldActionExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		25000122 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/Extensions/ScrollingoWidgetExtension/ScrollingoWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Extensions/ScrollingoWidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app.ScrollingoWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		25000123 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = VocabShield/Extensions/ScrollingoWidgetExtension/ScrollingoWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VocabShield/Extensions/ScrollingoWidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vocabshield.app.ScrollingoWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		20000060 /* Build configuration list for PBXNativeTarget "VocabShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20000122 /* Debug */,
+				20000123 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20000110 /* Build configuration list for PBXProject "VocabShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20000120 /* Debug */,
+				20000121 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		21000060 /* Build configuration list for PBXNativeTarget "VocabShieldTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				21000122 /* Debug */,
+				21000123 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		22000060 /* Build configuration list for PBXNativeTarget "DeviceActivityMonitorExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22000122 /* Debug */,
+				22000123 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23000060 /* Build configuration list for PBXNativeTarget "ShieldConfigurationExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23000122 /* Debug */,
+				23000123 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24000060 /* Build configuration list for PBXNativeTarget "ShieldActionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24000122 /* Debug */,
+				24000123 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		25000060 /* Build configuration list for PBXNativeTarget "ScrollingoWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25000122 /* Debug */,
+				25000123 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 20000100 /* Project object */;
+}

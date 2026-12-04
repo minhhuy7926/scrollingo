@@ -1,0 +1,12 @@
+{
+  "data": [
+    {
+      "filename": "verified_ipa_lexicon.json",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

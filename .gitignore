@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+._*
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.pbxproj.bak
+*.xcresult
+
+# SwiftPM / CocoaPods
+.build/
+.swiftpm/
+Pods/
+
+# Secrets & Certificates
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+*.cer
+*.key
+GoogleService-Info.plist
+VocabShield/Assets.xcassets/FirebaseGoogleServiceInfo.dataset/GoogleService-Info.plist
+
+# Personal / non-project artifacts
+job- BE intern.pdf
